@@ -15,13 +15,13 @@
 * Open MagicDraw
 * Select Tools/integration
 
-![select integration](/images/select_integration.png)
+![select integration](./images/select_integration.png)
 
 * Select Eclipse 3.7 or higher and click on Integrate/unintegrate
 * Select eclipse home directory
 
-![integrate](/images/integrate.png)
+![integrate](./images/integrate.png)
 
 * Click Integrate
-* Exit MegicDraw
+* Exit MagicDraw
 
