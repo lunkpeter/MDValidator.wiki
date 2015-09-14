@@ -13,5 +13,11 @@
 
 #Integrate MagicDraw into Eclipse
 * Open MagicDraw
-* 
+* Select Tools/integration
+![select integration](/images/select_integration.png)
+* Select Eclipse 3.7 or higher and click on Integrate/unintegrate
+* Select eclipse home directory
+![integrate](/images/integrate.png)
+* Click Integrate
+* Exit MegicDraw
 
